@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DE211",
+        "na": "Ingolstadt, Kreisfreie Stadt",
+        "lv": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [11.4257, 48.7665]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DE212",
+        "na": "München, Kreisfreie Stadt",
+        "lv": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [11.5820, 48.1351]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DE213",
+        "na": "Rosenheim, Kreisfreie Stadt",
+        "lv": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.1275, 47.8561]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DE214",
+        "na": "Altötting",
+        "lv": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.6767, 48.2273]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DE215",
+        "na": "Berchtesgadener Land",
+        "lv": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.8883, 47.7317]
+      }
+    }
+  ]
+}

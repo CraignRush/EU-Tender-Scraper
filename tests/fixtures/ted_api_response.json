@@ -1,0 +1,135 @@
+{
+  "results": [
+    {
+      "publication-number": "123456-2025",
+      "internal-identifier-proc": "PROC-2025-001",
+      "publication-date": "2025-12-20",
+      "deadline-receipt-tender-date-lot": ["2026-01-15"],
+      "deadline-receipt-tender-time-lot": ["14:00:00"],
+      "notice-title": [
+        {
+          "language": "DEU",
+          "text": "Ingenieurdienstleistungen für Brückenbau"
+        },
+        {
+          "language": "ENG",
+          "text": "Engineering services for bridge construction"
+        }
+      ],
+      "buyer-name": [
+        {
+          "language": "DEU",
+          "text": "Stadt München - Baureferat"
+        }
+      ],
+      "description-lot": [
+        {
+          "language": "DEU",
+          "text": "Planung und Überwachung des Neubaus einer Fußgängerbrücke über die Isar"
+        }
+      ],
+      "procedure-type": "open",
+      "notice-type": "contract-notice",
+      "contract-nature": "services",
+      "classification-cpv": ["71320000", "71322000"],
+      "place-of-performance-subdiv-lot": ["DE212"],
+      "place-of-performance-city-lot": ["München"],
+      "place-of-performance-post-code-lot": ["80331"],
+      "place-of-performance-country-lot": ["DEU"],
+      "estimated-value-lot": [
+        {
+          "amount": 250000,
+          "currency": "EUR"
+        }
+      ],
+      "contract-duration-period-lot": [
+        {
+          "duration": 18,
+          "unit": "MONTH"
+        }
+      ],
+      "buyer-email": ["vergabe@muenchen.de"],
+      "buyer-contact-point": ["Dr. Anna Schmidt"],
+      "buyer-city": ["München"],
+      "buyer-country": ["DEU"],
+      "announcement-url": "https://ted.europa.eu/en/notice/-/detail/123456-2025",
+      "document-url-lot": ["https://ted.europa.eu/api/v3/notices/123456-2025/documents/pdf"],
+      "submission-url-lot": ["https://vergabe.muenchen.de/submission/123456"],
+      "links": [
+        {
+          "href": "https://ted.europa.eu/api/v3/notices/123456-2025.xml",
+          "rel": "alternate",
+          "type": "application/xml",
+          "hreflang": "MUL"
+        },
+        {
+          "href": "https://ted.europa.eu/api/v3/notices/123456-2025.pdf",
+          "rel": "alternate",
+          "type": "application/pdf",
+          "hreflang": "DEU"
+        }
+      ]
+    },
+    {
+      "publication-number": "123457-2025",
+      "internal-identifier-proc": "PROC-2025-002",
+      "publication-date": "2025-12-21",
+      "deadline-receipt-tender-date-lot": ["2026-01-20"],
+      "deadline-receipt-tender-time-lot": ["12:00:00"],
+      "notice-title": [
+        {
+          "language": "DEU",
+          "text": "Architektenleistungen für Schulneubau"
+        }
+      ],
+      "buyer-name": [
+        {
+          "language": "DEU",
+          "text": "Landkreis Ingolstadt"
+        }
+      ],
+      "description-lot": [
+        {
+          "language": "DEU",
+          "text": "Architektenleistungen Leistungsphasen 1-9 für den Neubau einer Grundschule mit Sporthalle"
+        }
+      ],
+      "procedure-type": "restricted",
+      "notice-type": "contract-notice",
+      "contract-nature": "services",
+      "classification-cpv": ["71200000", "71220000"],
+      "place-of-performance-subdiv-lot": ["DE211"],
+      "place-of-performance-city-lot": ["Ingolstadt"],
+      "place-of-performance-post-code-lot": ["85049"],
+      "place-of-performance-country-lot": ["DEU"],
+      "estimated-value-lot": [
+        {
+          "amount": 850000,
+          "currency": "EUR"
+        }
+      ],
+      "contract-duration-period-lot": [
+        {
+          "duration": 36,
+          "unit": "MONTH"
+        }
+      ],
+      "buyer-email": ["vergabestelle@landkreis-in.de"],
+      "buyer-contact-point": ["Herr Thomas Müller"],
+      "buyer-city": ["Ingolstadt"],
+      "buyer-country": ["DEU"],
+      "announcement-url": "https://ted.europa.eu/en/notice/-/detail/123457-2025",
+      "links": [
+        {
+          "href": "https://ted.europa.eu/api/v3/notices/123457-2025.xml",
+          "rel": "alternate",
+          "type": "application/xml",
+          "hreflang": "MUL"
+        }
+      ]
+    }
+  ],
+  "total": 2,
+  "page": 1,
+  "pageSize": 100
+}

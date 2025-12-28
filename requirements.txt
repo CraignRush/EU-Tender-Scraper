@@ -1,0 +1,24 @@
+﻿# EU-Vergabe-Scraper - Core Dependencies
+# For pip-based installation (alternative to conda environment.yml)
+
+# Core dependencies
+requests>=2.32.0
+openpyxl>=3.1.0
+pyyaml>=6.0
+python-dateutil>=2.9.0
+python-dotenv>=1.0.0
+
+# Development dependencies (optional)
+pytest>=8.0.0
+pytest-cov>=4.1.0
+pytest-mock>=3.12.0
+responses>=0.24.0
+
+# Documentation dependencies (optional)
+sphinx>=7.2.0
+sphinx-rtd-theme>=2.0.0
+
+# Jupyter notebooks (optional)
+ipykernel>=6.29.0
+ipython>=8.20.0
+jupyter-client>=8.6.0

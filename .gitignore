@@ -1,0 +1,43 @@
+
+# Ignore IDE and editor specific files
+.idea
+.vscode
+
+# Byte-compiled / optimized / DLL files
+~*
+
+# Log files and logs directory
+*.log
+logs/
+
+# Environment files (sensitive credentials)
+.env
+
+# Excel output files (may contain sensitive data)
+*.xlsx
+output/
+
+# Python cache files
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Conda environment files
+.conda/
+coverage.xml
+.coverage
+
+# Cache directory (contains downloaded data)
+cache/
+
+# HTML coverage reports
+htmlcov/
+
+# Sent emails archive (may contain sensitive information)
+sent_emails/
+
+# Jupyter Notebook preview files
+notebooks/email_preview.html

@@ -1,0 +1,137 @@
+# ============================================================
+# TED Scraper Konfiguration
+# ============================================================
+# Alle Parameter für den EU-Vergabe-Scraper
+# ============================================================
+
+# --- Suchparameter ---
+suche:
+  # CPV-Codes für die Suche (Ingenieursdienstleistungen)
+  cpv_codes:
+    - "71322200"  # Planung von Pipelines
+    - "71322300"  # Planung von Brücken
+    - "71322400"  # Planung von Dämmen
+    - "71322500"  # Vermessungsdienste
+  
+  # Zentrale Region (NUTS3-Code)
+  zentrum_nuts: "DE211"  # Ingolstadt (Stadt)
+  
+  # Suchradius in Kilometern
+  radius_km: 100
+  
+  # Zeitraum: Veröffentlichungen der letzten X Tage
+  tage_zurueck: 31
+  
+  # Fallback-Regionen falls NUTS-Download fehlschlägt
+  fallback_regionen:
+    - "DE211"
+    - "DE21A"
+    - "DE21B"
+    - "DE21C"
+    - "DE21H"
+    - "DE21K"
+    - "DE227"
+    - "DE229"
+    - "DE236"
+    - "DE238"
+    - "DE255"
+    - "DE256"
+    - "DE257"
+    - "DE259"
+    - "DE25A"
+
+# --- API-Einstellungen ---
+api:
+  # TED API Endpunkt
+  url: "https://api.ted.europa.eu/v3/notices/search"
+  
+  # Maximale Ergebnisse pro Seite
+  max_ergebnisse: 100
+  
+  # Maximale Anzahl Seiten (Pagination)
+  max_pages: 10
+  
+  # Timeout für API-Anfragen in Sekunden
+  timeout: 30
+  
+  # Retry-Logik bei Fehlern
+  retry_attempts: 3
+  retry_delay: 2  # Sekunden zwischen Versuchen (exponentiell)
+  
+  # Rate Limiting: Pause zwischen Seiten in Sekunden
+  rate_limit_delay: 0.5
+  
+  # Suchbereich (ACTIVE = nur aktive Ausschreibungen)
+  scope: "ACTIVE"
+
+# --- Logging-Einstellungen ---
+logging:
+  # Log-Datei
+  file: "logs/ted_scraper.log"
+  
+  # Maximale Größe pro Log-Datei in MB
+  max_size_mb: 5
+  
+  # Anzahl der Backup-Dateien
+  backup_count: 3
+  
+  # Log-Level für Konsole (INFO, DEBUG, WARNING, ERROR)
+  console_level: "INFO"
+  
+  # Log-Level für Datei
+  file_level: "DEBUG"
+
+# --- Cache-Einstellungen ---
+cache:
+  # NUTS-Daten Cache
+  nuts_file: "cache/nuts_cache.json"
+  
+  # CPV-Beschreibungen Cache
+  cpv_file: "cache/cpv_cache.json"
+  
+  # NUTS-Daten Quelle (Eurostat)
+  nuts_url: "https://raw.githubusercontent.com/eurostat/Nuts2json/master/pub/v2/2021/4326/nutspt_3.json"
+  
+  # EU SPARQL Endpunkt für CPV-Beschreibungen
+  cpv_sparql_url: "https://publications.europa.eu/webapi/rdf/sparql"
+
+# --- History/Deduplizierung ---
+history:
+  # History-Datei für gesehene Ausschreibungen
+  file: "cache/history.json"
+  
+  # Alte Einträge nach X Tagen löschen (0 = nie löschen)
+  retention_days: 90
+
+# --- E-Mail-Benachrichtigung ---
+email:
+  # E-Mail-Versand aktivieren/deaktivieren
+  enabled: true
+  
+  # SMTP Server-Einstellunge
+  smtp_server: "smtp.example.de"
+  smtp_port: 587
+  use_tls: true
+  
+  # Betreff der E-Mail
+  subject: "Neue EU-Ausschreibungen gefunden"
+  
+  # E-Mail-Format: html (schöne Formatierung) oder plain (einfacher Text)
+  format: "html"  # Optionen: html, plain
+  
+  # E-Mail auch ohne neue Ergebnisse senden?
+  send_on_no_results: true
+  
+  # Excel-Datei als Anhang?
+  attach_excel: true
+  
+  # Hinweis: Zugangsdaten (SMTP_USER, SMTP_PASSWORD, EMAIL_RECIPIENTS)
+  # werden aus der .env-Datei geladen (siehe .env.example)
+
+# --- Ausgabe-Einstellungen ---
+ausgabe:
+  # Verzeichnis für Excel-Dateien (leer = aktuelles Verzeichnis)
+  verzeichnis: "output"
+  
+  # Dateinamens-Präfix
+  dateiname_praefix: "EU_Ausschreibungen"
