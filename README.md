@@ -1,4 +1,4 @@
-# EU Vergabe Scraper
+# EU Tender Scraper
 
 Automated monitoring of EU public procurement tenders from the [TED (Tenders Electronic Daily)](https://ted.europa.eu/) database. Set your criteria once, run weekly, and receive clean Excel reports with email notifications.
 
@@ -334,7 +334,7 @@ Key documentation pages:
 
 ## License
 
-[Your License Here - e.g., MIT]
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
